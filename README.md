@@ -2,6 +2,8 @@
 
 Données du [baromètre des rendements du crowdlending](https://rendement.top/barometre-rendements-crowdlending-2026/) publié par [Rendement.top](https://rendement.top).
 
+Version citable (DOI) : [10.5281/zenodo.25064873](https://doi.org/10.5281/zenodo.25064873) — dépôt Zenodo : https://zenodo.org/records/25064873
+
 19 plateformes de crowdlending comparées : rendement indicatif, ticket minimum, garantie, liquidité et note éditoriale.
 
 ## Fichier
